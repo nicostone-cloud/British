@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nico's Citizenship + Birthday Bash</title>
+<meta property="og:title" content="Nico's Citizenship + Birthday Bash">
+<meta property="og:description" content="It's official, I'm British now, and it's my birthday. Garden party then beers. Dress code: British Icons.">
+<style>
+  :root{
+    --blue:#012169;
+    --red:#C8102E;
+    --white:#ffffff;
+    --cream:#fdf6e9;
+    --ink:#0b1e3f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Helvetica Neue",Arial,sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:680px;margin:0 auto;padding:0 20px 60px;}
+
+  /* Header with animated Union Jack sweep */
+  header{
+    position:relative;
+    text-align:center;
+    padding:64px 20px 48px;
+    color:var(--white);
+    overflow:hidden;
+    background:
+      linear-gradient(135deg, rgba(1,33,105,.92), rgba(200,16,46,.88)),
+      repeating-linear-gradient(45deg, rgba(255,255,255,.08) 0 20px, transparent 20px 40px);
+    background-size:cover, 200% 200%;
+    animation:drift 18s linear infinite;
+  }
+  @keyframes drift{0%{background-position:0 0,0 0}100%{background-position:0 0,200% 200%}}
+  header .flag{font-size:56px;line-height:1;filter:drop-shadow(0 2px 6px rgba(0,0,0,.3));}
+  header h1{
+    font-size:40px;
+    letter-spacing:.5px;
+    margin:14px 0 6px;
+    text-shadow:0 2px 10px rgba(0,0,0,.35);
+  }
+  header .kicker{
+    display:inline-block;
+    background:var(--white);
+    color:var(--red);
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-size:12px;
+    padding:6px 14px;
+    border-radius:999px;
+    margin-bottom:8px;
+  }
+  header p{font-size:18px;opacity:.95;max-width:520px;margin:10px auto 0;}
+
+  /* GIF strip */
+  .gifs{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+    margin:-28px auto 0;
+    position:relative;
+    z-index:2;
+  }
+  .gif{
+    aspect-ratio:1/1;
+    border-radius:16px;
+    overflow:hidden;
+    background:var(--blue);
+    box-shadow:0 10px 25px rgba(0,0,0,.18);
+    display:flex;align-items:center;justify-content:center;
+    position:relative;
+  }
+  .gif img{width:100%;height:100%;object-fit:cover;display:block;}
+  .gif .fallback{font-size:44px;display:none;}
+  .gif img.broken{display:none;}
+  .gif img.broken + .fallback{display:block;}
+  .gif .cap{
+    position:absolute;bottom:0;left:0;right:0;
+    background:linear-gradient(transparent,rgba(0,0,0,.72));
+    color:#fff;font-size:11px;font-weight:700;
+    text-transform:uppercase;letter-spacing:.5px;
+    padding:16px 6px 5px;text-align:center;
+  }
+
+  /* Detail cards */
+  .card{
+    background:var(--white);
+    border-radius:18px;
+    padding:24px 26px;
+    margin-top:22px;
+    box-shadow:0 4px 18px rgba(1,33,105,.08);
+    border-top:5px solid var(--red);
+  }
+  .card h2{
+    font-size:14px;text-transform:uppercase;letter-spacing:2px;
+    color:var(--red);margin-bottom:12px;
+  }
+  .detail{display:flex;gap:14px;align-items:flex-start;margin:12px 0;font-size:17px;}
+  .detail .ic{font-size:22px;width:28px;text-align:center;flex:none;}
+  .detail strong{display:block;}
+  .detail span{opacity:.7;font-size:15px;}
+
+  .dress span{
+    display:inline-block;background:var(--cream);
+    border:1px solid rgba(1,33,105,.15);
+    border-radius:999px;padding:6px 12px;margin:4px 6px 0 0;
+    font-size:14px;font-weight:600;
+  }
+
+  /* RSVP */
+  .cta{text-align:center;margin:30px 0 6px;}
+  .cta a{
+    display:inline-block;
+    background:var(--red);
+    color:#fff;
+    text-decoration:none;
+    font-size:20px;font-weight:800;
+    letter-spacing:.5px;
+    padding:18px 44px;
+    border-radius:999px;
+    box-shadow:0 8px 22px rgba(200,16,46,.35);
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .cta a:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(200,16,46,.45);}
+  .cta .note{font-size:13px;opacity:.6;margin-top:12px;}
+
+  footer{text-align:center;margin-top:34px;font-size:14px;opacity:.55;}
+
+  @media(max-width:480px){
+    header h1{font-size:30px;}
+    .detail{font-size:16px;}
+    .gif .cap{font-size:9px;}
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="flag">🇬🇧</div>
+    <span class="kicker">You're Invited</span>
+    <h1>Nico's Citizenship<br>&amp; Birthday Bash</h1>
+    <p>It's official, I'm British now (paperwork and all), and it's my birthday. Naturally, this calls for a garden party followed by beers.</p>
+  </header>
+
+  <div class="wrap">
+    <div class="gifs">
+      <div class="gif">
+        <img src="https://i.giphy.com/5xtDary5dY24IawVJug.gif" alt="Paddington" onerror="this.classList.add('broken')">
+        <span class="fallback">🧸</span>
+        <div class="cap">Paddington</div>
+      </div>
+      <div class="gif">
+        <img src="https://i.giphy.com/ZlX5OkGimv6Pqnuxnm.gif" alt="James Bond" onerror="this.classList.add('broken')">
+        <span class="fallback">🕴️</span>
+        <div class="cap">007</div>
+      </div>
+      <div class="gif">
+        <img src="https://i.giphy.com/FD4LTw3veYuZZwurxx.gif" alt="Spice Girls" onerror="this.classList.add('broken')">
+        <span class="fallback">✌️</span>
+        <div class="cap">Girl Power</div>
+      </div>
+      <div class="gif">
+        <img src="https://i.giphy.com/3oEjHTYcMp7KfbGYHC.gif" alt="The Queen" onerror="this.classList.add('broken')">
+        <span class="fallback">👑</span>
+        <div class="cap">The Queen</div>
+      </div>
+      <div class="gif">
+        <img src="https://i.giphy.com/OSOOHw7N9gb3R06OU7.gif" alt="Party corgi" onerror="this.classList.add('broken')">
+        <span class="fallback">🐕</span>
+        <div class="cap">Corgi</div>
+      </div>
+      <div class="gif" style="background:var(--red);">
+        <span class="fallback" style="display:block;">🍺</span>
+        <div class="cap">Beers After</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>The Details</h2>
+      <div class="detail"><span class="ic">📅</span><div><strong>Saturday 8 August, 3pm</strong><span>Garden party at the house</span></div></div>
+      <div class="detail"><span class="ic">📍</span><div><strong>34a Princess Road, NW6 5QU</strong><span>Come round the back for the garden</span></div></div>
+      <div class="detail"><span class="ic">🍻</span><div><strong>After-party: TBC</strong><span>Beers out once the garden winds down</span></div></div>
+    </div>
+
+    <div class="card dress">
+      <h2>Dress Code: British Icons</h2>
+      <p style="margin-bottom:10px;">If Britain would recognise it, wear it. A few ideas:</p>
+      <span>Paddington Bear</span><span>James Bond</span><span>Posh Spice</span>
+      <span>The Queen</span><span>A red postbox</span><span>Full English</span>
+      <span>A pint of bitter</span><span>Freddie Mercury</span>
+    </div>
+
+    <div class="cta">
+      <a href="https://forms.gle/McRnKiem6dCtjSQY7" target="_blank" rel="noopener">RSVP Now →</a>
+      <div class="note">RSVP below or forever hold your Pimm's.</div>
+    </div>
+
+    <footer>See you in the garden. 🇬🇧🎉</footer>
+  </div>
+</body>
+</html>
